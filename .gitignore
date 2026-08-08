@@ -1,0 +1,6 @@
+.idea
+.reference
+node_modules
+icons
+index.js
+data/*.json
