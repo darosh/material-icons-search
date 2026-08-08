@@ -1,0 +1,42 @@
+{
+  "name": "material-icons-search",
+  "description": "",
+  "version": "1.0.0",
+  "author": "",
+  "allowScripts": {
+    "sharp@0.35.3": true,
+    "sharp@0.27.2": true
+  },
+  "devDependencies": {
+    "@material-design-icons/svg": "0.14.15",
+    "@material-symbols/svg-200": "0.45.10",
+    "@material-symbols/svg-400": "0.45.10",
+    "@mdi/light-svg": "0.2.63",
+    "@mdi/svg": "7.4.47",
+    "json-stringify-pretty-compact": "3.0.0",
+    "lodash": "4.18.1",
+    "mkdirp": "1.0.4",
+    "recursive-readdir": "2.2.3",
+    "rimraf": "3.0.2",
+    "sharp": "0.35.3",
+    "similar-icons": "github:darosh/similar-icons#1b1ed867bfa89ed736a28110267cc7d671bfcd86",
+    "svgpath": "^2.6.0",
+    "xml2js": "0.6.2"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "build": "npm run clean && npm run build:1:load && npm run build:2:render && npm run build:3:compare && npm run build:4:bundle && npm run build:5:unique && npm run build:6:export && npm run build:7:check",
+    "build:1:load": "node scripts/load.js",
+    "build:2:render": "node scripts/render.js",
+    "build:3:compare": "node scripts/compare.js",
+    "build:4:bundle": "node scripts/bundle.js",
+    "build:5:unique": "node scripts/unique.js",
+    "build:6:export": "node scripts/export.js",
+    "build:7:check": "node scripts/check.js",
+    "clean": "rimraf index.js icons data/*.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "commonjs"
+}
