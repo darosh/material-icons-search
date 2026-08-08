@@ -13,6 +13,7 @@
     "@material-symbols/svg-400": "0.45.10",
     "@mdi/light-svg": "0.2.63",
     "@mdi/svg": "7.4.47",
+    "gh-pages": "^6.3.0",
     "json-stringify-pretty-compact": "3.0.0",
     "lodash": "4.18.1",
     "mkdirp": "1.0.4",
@@ -35,6 +36,7 @@
     "build:5:unique": "node scripts/unique.js",
     "build:6:export": "node scripts/export.js",
     "build:7:check": "node scripts/check.js",
+    "deploy": "node scripts/deploy.js",
     "clean": "rimraf index.js icons data/*.json",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
